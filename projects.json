@@ -31,7 +31,7 @@
           "available": true,
           "diagram": "projects/flipper-c3/esp32c3/diagram.png",
           "fw": "flipper-c3/esp32c3",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         {
           "id": "esp32-wroom",
