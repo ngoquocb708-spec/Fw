@@ -78,6 +78,23 @@
           "version": "1.0.0"
         }
       ]
+    },
+    {
+      "id": "all-be-gone",
+      "name": "ALL-BE-GONE",
+      "emoji": "📡",
+      "description": "Infrared transmitter and receiver on an ESP32-C3 Super Mini, with an SSD1306 OLED and 4 buttons.",
+      "boards": [
+        {
+          "id": "esp32-c3-supermini",
+          "name": "ESP32-C3 Super Mini",
+          "chip": "ESP32-C3",
+          "available": true,
+          "diagram": "projects/all-be-gone/esp32c3/diagram.png",
+          "fw": "all-be-gone/esp32c3",
+          "version": "1.0.0"
+        }
+      ]
     }
   ]
 }
